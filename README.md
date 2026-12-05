@@ -1,5 +1,9 @@
 # devio-litellm-hitl
 
+## 元記事
+
+- https://dev.classmethod.jp/articles/python-litellm-hitl/
+
 ## このリポジトリについて
 
 DevelopersIO（dev.classmethod.jp）の記事で使ったサンプルコードです。
